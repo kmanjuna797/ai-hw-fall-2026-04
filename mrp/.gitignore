@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/tok.json
+deck/pg-*.png
+deck/s*.png
+deck/contact.png
+.DS_Store

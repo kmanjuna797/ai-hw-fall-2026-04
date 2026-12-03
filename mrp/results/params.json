@@ -1,0 +1,9 @@
+{
+ "params": "1,170,944",
+ "d": 128,
+ "layers": 2,
+ "heads": 4,
+ "vocab": 6000,
+ "maxlen": 48,
+ "total_min": "~32"
+}
